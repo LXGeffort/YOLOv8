@@ -1,0 +1,16 @@
+# 设置数据集的路径
+#path: /root/autodl-tmp/ljj/peanut/datasets  # dataset root dir
+#path: D:/Dataset/drowning_normal_datasets/images  # dataset root dir
+path: ../Maize
+
+train: train/images
+val:  valid/images
+test:
+
+nc: 1
+names: ["water"]
+
+
+
+
+
